@@ -15,4 +15,8 @@ En **Netbeans** deben importar el proyecto y agregar un servidor **Tomcat 8.5**,
 
 Luego de importado el proyecto, es necesario que descarguen el archivo de configuración de JPA desde: [https://drive.google.com/open?id=1o5P_1zcG7BZtm07k_X_kr1PDfypg-a3B](https://drive.google.com/open?id=1o5P_1zcG7BZtm07k_X_kr1PDfypg-a3B) y pegarlo en _/src/config/_, dentro del cual deberán modificar los parametros de su base de datos, generalmente solo se debería modificar el nombre de la base de datos, el usuario y la contraseña.
 
+********************************************************
+### **Información general**
+El driver de MySQL se encuentra en _/src/java mysql_
+
 
