@@ -24,5 +24,6 @@ Luego de importado el proyecto, es necesario que descarguen el archivo de config
 * La carpeta en donde se encuentran los archivos listados arriba es la siguiente: [https://drive.google.com/open?id=1QcekJoqMYykM7DifiNg5qB1a0kIv4tf0](https://drive.google.com/open?id=1QcekJoqMYykM7DifiNg5qB1a0kIv4tf0)
 
 * Antes de realizar un commit, verifiquen que los archivos modificados que se van a subir al repositorio no superen la cantidad de 1 a 10, o de la cantidad de archivos en los que trabajaron en el proyecto, en caso de ser mas de estos es probable que se vayan a subir archivos de configuración de Netbeans, lo que afectaría el proyecto de los demás. Si esto ocurre por favor avisar para verificar los archivos ignorados en git. ya que solamente deben subirse los archivos propios del proyecto.
+ 
 
 
