@@ -5,7 +5,7 @@ Para la importación de base de datos se debe tener en cuenta lo siguiente:
 * Debe llamarse "**uniajc**"
 * Debe ser una base de datos MySQL o MariaDB
 
-El script de creacion se encuentra en: [https://drive.google.com/open?id=1vT50xx63wTee44yXFA10v14--jsP2N-4](https://drive.google.com/open?id=1vT50xx63wTee44yXFA10v14--jsP2N-4) (uniajc.sql)
+El script de creación se encuentra en: [https://drive.google.com/open?id=1vT50xx63wTee44yXFA10v14--jsP2N-4](https://drive.google.com/open?id=1vT50xx63wTee44yXFA10v14--jsP2N-4) (uniajc.sql)
 
 ********************************************************
 ### **Importación de proyecto**
@@ -13,7 +13,7 @@ El script de creacion se encuentra en: [https://drive.google.com/open?id=1vT50xx
 Deben bajar el proyecto clonando el repositorio _Sisgeho_ (https://github.com/kenjitm/Sisgeho) en sus equipos.
 En **Netbeans** deben importar el proyecto y [agregar un servidor Tomcat 8.5](https://github.com/kenjitm/Sisgeho/wiki/Agregar-servidor-Tomcat-a-Netbeans), el cual pueden descargar o utilizar el que se encuentra en (/) la raiz del proyecto.
 
-Luego de importado el proyecto, es necesario que descarguen el archivo de configuración de JPA desde: [https://drive.google.com/open?id=1o5P_1zcG7BZtm07k_X_kr1PDfypg-a3B](https://drive.google.com/open?id=1o5P_1zcG7BZtm07k_X_kr1PDfypg-a3B) (persistence.xml) y pegarlo en _/src/config/_, dentro del cual deberán modificar los parametros de su base de datos, generalmente solo se debería modificar el nombre de la base de datos, el usuario y la contraseña.
+Luego de importado el proyecto, es necesario que descarguen el archivo de configuración de JPA desde: [https://drive.google.com/open?id=1o5P_1zcG7BZtm07k_X_kr1PDfypg-a3B](https://drive.google.com/open?id=1o5P_1zcG7BZtm07k_X_kr1PDfypg-a3B) (persistence.xml) y pegarlo en _/src/config/_, dentro del archivo deberán modificar los parámetros de su base de datos, es decir, el nombre de la base de datos, el usuario y la contraseña.
 
 ********************************************************
 ### **Información general**
