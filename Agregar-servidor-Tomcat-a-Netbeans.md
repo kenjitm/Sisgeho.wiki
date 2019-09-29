@@ -2,7 +2,7 @@ Para el despliege de la aplicacion es necesario que Netbeans tenga agregado un s
 
 Para agregar el servidor a Tomcat pueden ir a la pestaña _Servicios_ 
 <p align="center">
-  <img src="https://www.screencast.com/t/ODfso7odET0Y" />
+  <img src="https://content.screencast.com/users/kenjitm/folders/Jing/media/cd3a0853-dcbc-4f02-8a12-e70ebae38dd5/2019-09-29_1811.png" />
 </p>
 
 sobre _Servidores_ dar click derecho y seleccionar la opcion _Agregar servidor_
