@@ -17,8 +17,10 @@ Luego de importado el proyecto, es necesario que descarguen el archivo de config
 
 ********************************************************
 ### **Información general**
-El driver de MySQL se encuentra en _/src/java mysql_
-Siempre trabajar en la rama dev del repositorio. Actualmente existen dos ramas: dev y master. Por eso asegúrense de siempre realizar todos sus commit/push sobre esta rama.
-La carpeta en donde se encuentran los archivos listados arriba es la siguiente: [https://drive.google.com/open?id=1QcekJoqMYykM7DifiNg5qB1a0kIv4tf0](https://drive.google.com/open?id=1QcekJoqMYykM7DifiNg5qB1a0kIv4tf0)
+* El driver de MySQL se encuentra en _/src/java mysql_ (com.mysql.jdbc_5.1.5.jar)
+
+* Siempre trabajar en la rama dev del repositorio. Actualmente existen dos ramas: dev y master. Por eso asegúrense de siempre realizar todos sus commit/push sobre esta rama.
+
+* La carpeta en donde se encuentran los archivos listados arriba es la siguiente: [https://drive.google.com/open?id=1QcekJoqMYykM7DifiNg5qB1a0kIv4tf0](https://drive.google.com/open?id=1QcekJoqMYykM7DifiNg5qB1a0kIv4tf0)
 
 
