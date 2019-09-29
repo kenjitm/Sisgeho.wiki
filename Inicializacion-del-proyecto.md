@@ -5,7 +5,7 @@ Para la importación de base de datos se debe tener en cuenta lo siguiente:
 * Debe llamarse "**uniajc**"
 * Debe ser una base de datos MySQL o MariaDB
 
-El script de creacion se encuentra en: [https://drive.google.com/open?id=1vT50xx63wTee44yXFA10v14--jsP2N-4](https://drive.google.com/open?id=1vT50xx63wTee44yXFA10v14--jsP2N-4)
+El script de creacion se encuentra en: [https://drive.google.com/open?id=1vT50xx63wTee44yXFA10v14--jsP2N-4](https://drive.google.com/open?id=1vT50xx63wTee44yXFA10v14--jsP2N-4) (uniajc.sql)
 
 ********************************************************
 ### **Importación de proyecto**
